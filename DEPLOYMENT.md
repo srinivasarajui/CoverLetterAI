@@ -37,6 +37,7 @@ HuggingFace Spaces offers free hosting for Gradio applications.
    - Click "Create Space"
 
 3. **No secrets needed!**
+
    - The app uses BYOK (Bring Your Own Key) mode
    - Users will enter their own OpenAI API keys via the UI
    - No configuration required - just deploy!
@@ -46,7 +47,8 @@ HuggingFace Spaces offers free hosting for Gradio applications.
    **Option A: Using Git**
    ```bash
    # Add HuggingFace remote
-   git remote add hf https://huggingface.co/spaces/<your-username>/<space-name>
+   git remote add hf https://huggingface.co/spaces/srinivasarajui/cover_letter_ai
+   https://huggingface.co/spaces/<your-username>/<space-name>
 
    # Push to HuggingFace
    git push hf main
